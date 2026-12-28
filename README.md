@@ -332,8 +332,8 @@ ORDER BY weekday_number, hour_of_day;
 These actionable items are based on the results of this analysis alone:
 - Between the current open hours of 0700 to 2000 and days in the week, focus on accommodating orders occurring between 0800 to 1700 from Wednesday to Sunday. This is an "8-5" shift period, so you'll need employees able to work on weekends.
 - Consider additional part-time or seasonal help on weekends and "atypical hours," and/or have staggered full-time staffing assigned to either Mon-Fri and Wed-Sun across the work weeks. Budget allowances for overtime to handle later (and more) orders (e.g. Thursday on 1700 to 1800) for infrequent fluctuations in work loads throughout the year.
-- You can move starting time for Sunday up to 1000 instead of 0900. On weekdays, starting time may go to 0800 instead of 0600 or 0700.
-    - This results in a reduction in operational costs by reducing labor hours required to achieve similar sales outcomes.
+    - You may also consider four 10-hour workdays (0800–1800) with staggered full-time employee schedules of Monday–Thursday and Thursday–Sunday. Thursday is a designated preparation day for all employees to do a structured shift handoff and coordinate, communicate, and prepare store operations for buffering anticipated weekend demand.
+- You can move starting time up to 0800 and closing time down to 1800 to reduce operational expenses while achieving similar sales revenue.
 - Create a dedicated space for our most "popular" items customers may easily find within stores, as our top 10 items account for ~10% of all total sales.
 - Majority of revenue comes from customers who are invested, make frequent orders, and spend plenty of money. As this is already a large portion of our current customer base, focus on retention and offer bonuses, discounts, promotions, and rewards for "frequent flyers" to ensure continued business.
 - Most sales occur between September to December, so plan budget for more seasonal employee onboarding during these months and set aside a percentage of profits to cover expenditures throughout the rest of the year in the "slow" period.
