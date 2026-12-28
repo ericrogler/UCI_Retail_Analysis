@@ -300,6 +300,8 @@ ORDER BY sales_value DESC;
 ```
 ![Results for Percentage of Sales](https://i.imgur.com/jaE0UKe.png)
 
+**Result:** Our top 10 items account for ~10% of all total sales.
+
 ```sql
 -- Which weekdays and hours generate the most sales?
 
@@ -317,6 +319,10 @@ GROUP BY
     EXTRACT(HOUR FROM invoice_date)
 ORDER BY weekday_number, hour_of_day;
 ```
+
+**Result:**
+1. Thursday has more orders on later days and weekend days (Friday, Saturday, Sunday) are where most orders occur.
+2. Between the hours of 0900 to 1700 are where the majority of sales occur.
 
 ![Weekdays (and Hour on weekday) Sales Generation](https://i.imgur.com/9Nw0T0t.png)
 
