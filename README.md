@@ -326,6 +326,9 @@ These actionable items are based on the results of this analysis alone:
     - This results in a reduction in operational costs by reducing labor hours required to achieve similar sales outcomes.
 - Create a dedicated space for our most "popular" items customers may easily find within stores, as our top 10 items account for ~10% of all total sales.
 - Majority of revenue comes from customers who are invested, make frequent orders, and spend plenty of money. As this is already a large portion of our current customer base, focus on retention and offer bonuses, discounts, promotions, and rewards for "frequent flyers" to ensure continued business.
+- Most sales occur between September to December, so plan budget for more seasonal employee onboarding during these months and set aside a percentage of profits to cover expenditures throughout the rest of the year in the "slow" period.
+    - Save enough in Q4 to weather through emergencies in Q1, Q2, and Q3 so to speak.
+- During the "slow" period, direct more efforts towards exploring new markets and products, increasing upcoming sales, marketing, and brand visibility to bring in new customers.
 
 Further recommendations would require stakeholder and operational input before proceeding with additional plans.
 
