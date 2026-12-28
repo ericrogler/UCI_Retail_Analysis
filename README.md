@@ -321,15 +321,17 @@ ORDER BY weekday_number, hour_of_day;
 ```
 
 **Result:**
-1. Thursday has more orders on later days and weekend days (Friday, Saturday, Sunday) are where most orders occur.
-2. Between the hours of 0900 to 1700 are where the majority of sales occur.
+1. Thursday has more orders later in the day while other days are more spread out on which hours most sales occur at.
+3. Weekend days (Friday, Saturday, Sunday) are where the most orders and highest sales occur.
+2. Between the hours of 0800 to 1700 are where the majority of all sales occur.
 
 ![Weekdays (and Hour on weekday) Sales Generation](https://i.imgur.com/9Nw0T0t.png)
 
 ## Recommendations
 
 These actionable items are based on the results of this analysis alone:
-- Between the hours of 0700 to 2000, focus on orders occurring between 0900 to 1700. Have staff available to pick up "late" orders as needed between 1700-1900 on the weekdays, especially Thursday.
+- Between the current open hours of 0700 to 2000 and days in the week, focus on accommodating orders occurring between 0800 to 1700 from Wednesday to Sunday. This is an "8-5" shift period, so you'll need employees able to work on weekends.
+- Consider additional part-time or seasonal help on weekends and "atypical hours," and/or have staggered full-time staffing assigned to either Mon-Fri and Wed-Sun across the work weeks. Budget allowances for overtime to handle later (and more) orders (e.g. Thursday on 1700 to 1800) for infrequent fluctuations in work loads throughout the year.
 - You can move starting time for Sunday up to 1000 instead of 0900. On weekdays, starting time may go to 0800 instead of 0600 or 0700.
     - This results in a reduction in operational costs by reducing labor hours required to achieve similar sales outcomes.
 - Create a dedicated space for our most "popular" items customers may easily find within stores, as our top 10 items account for ~10% of all total sales.
