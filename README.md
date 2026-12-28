@@ -18,7 +18,7 @@ Our goal is to answer several questions, including:
 - What are our sales over a given period of time?
 - Can we determine cohorts from our customer base?
 
-To start, rather than import the dataset directly into PowerBI or Tableau, I started with Python to clean and convert the dataset into a parquet file type to later store in a PostgreSQL database. From there, the "cleaned" data is analyzed with SQL and divided across different views better suited for visualization. Finally, dashboards and charts are created to showcase findings and make it easy on the eyes for our would-be readers. This setup scales better rather than direct imports in case future files are too large or cumbersome for rudimentary processing.
+To start, rather than import the dataset directly into PowerBI or Tableau, I used Python to clean and convert the dataset into a parquet file type to later store in a PostgreSQL database. From there, the "cleaned" data is analyzed with SQL and divided across different views better suited for visualization. Finally, dashboards and charts are created to showcase findings and make it easy on the eyes for our would-be readers. This setup scales better rather than direct imports in case future files are too large or cumbersome for rudimentary processing.
 
 An overview of results/improvements:
 - Methods to reduce operating costs across the entire organization.
