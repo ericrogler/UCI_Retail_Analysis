@@ -72,8 +72,8 @@ print(f"Saved {len(df):,} rows to {output_path.resolve()}")
 
 The inspect data quality section describes what type of data is present *before* file transformation. Doing a similar check at each stage helps with debugging in the future.
 
-There are several reasons why I went with a parquet file for the database:
-1. We're dealing with OLAP and prioritizing handling read-many, write-once scenarios
+There are several reasons why I went with a parquet file for this particular database:
+1. We're dealing with OLAP and prioritizing handling read-many, write-once scenarios as I expect more queries to access the database compared to the rate of ingestion/updating information into the table (e.g. updating once per day vs many views per day).
 2. Open source technology avoiding vendor lock-in should we change tooling in the future.
 3. A surprisingly small file size!
     - For example, this script converted a 23 MB .xlsx file down into a ~4MB .parquet file! About a 75% decrease in file size.
