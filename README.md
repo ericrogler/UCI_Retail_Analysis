@@ -29,7 +29,7 @@ An overview of results/improvements:
 
 One assumption I made is our dataset was only somewhat clean going in. It was in a standardized format, but the column names and data types (e.g. string, integer, etc.) were *not* already set.
 
-SQL is better for data already inside a database, whereas another tool like Python is better for handling data *outside* a database.
+SQL is normally better for data already inside a database, whereas another tool like Python is better for handling data *outside* a database.
 
 The code is relatively short for this part:
 
